@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: raw_data
+    columns:
+      - name: Gender
+        data_tests:
+          - not_null:
+              config:
+                store_failures: true
+          - accepted_values:
+              arguments:
+                values: ['Male', 'Female']
+              config:
+                store_failures: true
